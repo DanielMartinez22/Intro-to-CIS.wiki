@@ -37,7 +37,7 @@ Why the PC are most used in playing videogames in a high performance than the ga
 I’ve searched different web pages about the topic and I contrasted it to write the true about it.  First of all, I’ve searched about what is the difference of meaning between PC and game device. Consequently, I’ve searched about the characteristics of each one and what performs better. Finally, I’ve toked the information contrasted and I write a report talking about that explaining why is better PC to play video games and their differences.
 
 The PC are most used in playing videogames in a high performance than consoles due his components that can arrive to a better performance (FPS, graphs, fluidity, and so on).  Also, the components can be changed if it’s damaged. 
-The difference between the PC and console is that PC can be used to play for hobby with friends and alone, but also is used to play in a competitive way. The console, can not stand the high quality, graphics, fluidity need it to a competitive game, but it’s usually used to play to have fun with friends and enjoy.
+The difference between the PC and console is that PC can be used to play for hobby with friends and alone, but also is used to play in a competitive way. The console, can not stand the high quality, graphics, fluidity need it to a competitive game, but it’s usually used to play to have fun with friends and enjoy the game.
 
 ***
 
