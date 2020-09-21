@@ -13,19 +13,7 @@ Look for the reason why is used the PC in esports and not the game devices as we
 I usually watch esports championships and I see all players playing through PC and not through any game device. So, here’s the problem. Why professional people use PC instead of game devices? To try answer this question I’m going to look for information about the esports and the different characteristics between a PC and game device. Also, this project is to know what are the advantage playing in PC that doesn’t have any game device. 
 To begin, there are few consoles, but the more known are the PS4, Xbox One, Nintendo Switch. Between the game devices named before, the characteristics are very similar but the Nintendo Switch is worse than the other ones.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+![Characteristic between PC and game devices](https://www.neostuff.net/wp-content/uploads/2015/01/especificaciones-t%C3%A9cnicas-xbox-vs-ps4-vs-pc.jpg)
 
 
 In the image, we can see the characteristics about the three types of console named before and the characteristics about a PC (Intel i7). As we can see, the differences between consoles and a PC is very high. So now a days, the PC is still developing more and more, that it means that now exists the intel core i9 and for the consoles, we have to wait years to get better and try to compete against PC.
@@ -58,9 +46,13 @@ I’ve searched different web pages about the topic and I contrasted it to write
 ## Results
 
 The results are very simple. After look for some pages, I get the results that PC can arrive to a better performance than any game device such as the fluidity, FPS, the graphics, and so on. This is because the components of a PC are better than the components from a console. Moreover, the components of the PC can be modified, that means that can arrive to a high performance than before. However, the consoles can not be modified and the only thing that can be still updating is the software
+
+![Comparison between console and PC](https://s.cel.ro/images/thumbs/mobil_mare_joc-minecraft-explorers-pack-download-code-pentru-xbox-one-4.jpg)
+
 As we can see, in this game (Minecraft), the graphics are much better in PC than in console. We can see it clearly in the water, trees and sky.
 
- 
+![Comparison between PS4 and PC FPS](https://i.ytimg.com/vi/kNdpWQuy2Oo/hqdefault.jpg) 
+
 Also, we can se that in the PC we can arrive much more in FPS (144 FPS) than for example in PS4 (60 FPS).
 
 ***
@@ -78,13 +70,18 @@ Next future work I will write a report about new consoles such as PS5 and Xbox s
 
 ## References
 
-https://hardzone.es/2019/04/06/jugar-pc-vs-consola-ordenador-mejor/
-https://www.profesionalreview.com/2020/01/23/pc-o-consola-cual-es-mejor/
-https://www.gamingscan.com/pc-gaming-vs-console-gaming/#:~:text=Answer%3A,be%20a%20bit%20more%20expensive.
-https://predatorcheckpoint.com/pc-gamer-vs-consolas-mejor/#:~:text=Esto%20ocurre%20porque%20las%20consolas,de%20dar%20un%20rendimiento%20mayor.
-https://www.neostuff.net/xbox-one-vs-ps4-vs-pc-cual-es-mejor/
+- Usera, Juan Diego de. “Ventajas De Jugar En PC vs Consola: Por Qué El Ordenador Es Mejor En Casi Todo.” HardZone, HardZone, 24 June 2020, hardzone.es/2019/04/06/jugar-pc-vs-consola-ordenador-mejor/. 
 
-https://github.com/DanielMartinez22/Intro-to-CIS/tree/master/Assignment%20%231
-https://github.com/DanielMartinez22/Intro-to-CIS/tree/master/Assignment%20%231/Documentation
-https://github.com/DanielMartinez22/Intro-to-CIS/tree/master/Assignment%20%231/Source
-https://github.com/DanielMartinez22/Intro-to-CIS/blob/master/Assignment%20%231/read%20me.txt
+- Romero, Ana Alejandra. “PC o Consola: ¿Cuál Es Mejor? 【 2020 】 🎮🆚🖱️.” Profesional Review, Profesional Review, 22 Jan. 2020, www.profesionalreview.com/2020/01/23/pc-o-consola-cual-es-mejor/. 
+
+- Stewart, Samuel. “PC Gaming vs Console Gaming [2020 Guide].” GamingScan, GamingScan, 13 Aug. 2020, www.gamingscan.com/pc-gaming-vs-console-gaming/. 
+
+- Cuanás, Andrés. “Xbox One vs Ps4 vs PC ¿Cuál Es Mejor?” NeoStuff, NeoStuff, 29 Mar. 2016, www.neostuff.net/xbox-one-vs-ps4-vs-pc-cual-es-mejor/. 
+
+- https://github.com/DanielMartinez22/Intro-to-CIS/tree/master/Assignment%20%231
+
+- https://github.com/DanielMartinez22/Intro-to-CIS/tree/master/Assignment%20%231/Documentation
+
+- https://github.com/DanielMartinez22/Intro-to-CIS/tree/master/Assignment%20%231/Source
+
+- https://github.com/DanielMartinez22/Intro-to-CIS/blob/master/Assignment%20%231/read%20me.txt
