@@ -1,12 +1,14 @@
-Multi-Threading in Operating Systems
+# Multi-Threading in Operating Systems
 
 
-#Abstract
+## Abstract
+
 How the multi-threading has been improved as time passed and what advantages and disadvantages has led to this great development to improve the performance of computers. This topic is very important because time ago we could not execute more than one software at the same time due that we had just one processor. Now a days, we have more than one processor and we can execute and use more than one software at the same time.
 
 
-#Introduction
-Now a days, all of us use every day the PC/laptop and we execute more than one sotware at the same time. But, before start talking what we have today, I will start talking about the past, how the threading in Operating systems worked.
+## Introduction
+
+Now a days, all of us use every day the PC/laptop and we execute more than one software at the same time. But, before start talking what we have today, I will start talking about the past, how the threading in Operating systems worked.
 
 Firts of all, I will explain the difference among thread and multi-thread. A thread is the smallest sequence of programmed instructions that can be managed idependently by a scheduler, which is tipically a part of the operating system. The differents threads share a serie of sources as memory space, open files, and so on. A multi-thread is the ability of a central processing unit (CPU) to provide multipple threads of execution concurrently, supported by the operating system. 
 
@@ -16,7 +18,20 @@ Threading was exploted with the final purpose that some programs will be easier 
 
 The multithreading was developed as a consequence of the stuck of the threadings in the lates 90s. This advance allows accelerate the total perfomance of the system processing in all the tasks.
 
+Multihtreading has their advantages and disadvantages. As for the advantages, has improved the performance and the concurrency, access to multiple applications at the same time, reduced the number of servers, etc. As for the disadvantages, difficulty of writing code, difficulty of testing, difficulty of managing concurrency, etc. So, multihtreading is good for the improvment of the PC but, otherwise, has its complications.
 
 
-#References
+### Details of all items used
+
+CPU (central processing unit) interprets and carries out the basic instrcutions that operate a computer. A PC (personal computer) is a computer that can perform all by itself and it can be used just by one person at a time. Operating system is a set of programs that administrate all the activities among device hardware. Software (program) tells to the computer what tasks to perform and how to perform them.
+
+
+### Problem statement
+
+Why has been developed the multithreading in operating systems and for what purpose has it come.
+
+
+## References
+
 https://chsosunal20162911526.wordpress.com/2016/09/29/multihilos/#:~:text=Un%20programa%20multihilo%20contiene%20dos,una%20forma%20especializada%20de%20multitarea.
+https://docs.oracle.com/cd/E13203_01/tuxedo/tux71/html/pgthr5.htm
