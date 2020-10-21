@@ -3,7 +3,7 @@
 
 ## Abstract
 
-How the multi-threading has been improved as time passed and what advantages and disadvantages has led to this great development to improve the performance of computers. This topic is very important because time ago we could not execute more than one software at the same time due that we had just one processor. Now a days, we have more than one processor and we can execute and use more than one software at the same time.
+How the multi-threading has been improved as time passed and what advantages and disadvantages has led to this great development to improve the performance of computers. This topic is very important because time ago we could not execute more than one software at the same time due that we had one simple processor. Now a days, we have a complex processor whose allows us execute and use more than one software at the same time.
 
 
 ## Introduction
@@ -45,6 +45,13 @@ The results are very simple. After look for some pages, I got the results that m
 
 
 ## Conclusions 
+
+All in all, multithreading is much better for these reasons I commented before and this is why threading has been developed to multithreading. However, multithreading has their disadvantages.
+
+
+## Future works
+
+Next future work I will write a report about the difference between multithreading and multiprocessing. The questions will be, what are the differences between them and why the people confuse why do people confuse one for the other?
 
 
 ## References
