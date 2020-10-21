@@ -41,7 +41,11 @@ PC improvements, the multithreading each time it is developing more and more unt
 
 ## Results
 
-The results are very simple. After look for some pages, I got the results that multithreading is much better than threading becuase we can execute more than one software at a time
+The results are very simple. After look for some pages, I got the results that multithreading is much better than threading becuase we can execute more than one software at a time in compared with threading. 
+
+
+## Conclusions 
+
 
 ## References
 
