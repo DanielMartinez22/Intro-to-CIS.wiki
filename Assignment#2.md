@@ -31,6 +31,18 @@ CPU (central processing unit) interprets and carries out the basic instrcutions 
 Why has been developed the multithreading in operating systems and for what purpose has it come.
 
 
+## Methodology
+
+I've searched different web pages about the topic and I contrasted it to write the true about it. First fo all, I've searched about what is the difference of meaning between threading and multithreading. Consequently, I've searched about the purpose of each one and their advantages and disadvantages. Finally, I've toked the information contrasted and I wrote a report talking about the difference between them and why is better multithreading than threading.
+
+The multithreading, mainly, was developed initially to improve the performance and to execute more than one program at a time. A part of other 
+PC improvements, the multithreading each time it is developing more and more until reaching a point where we cannot imagine.
+
+
+## Results
+
+
+
 ## References
 
 https://chsosunal20162911526.wordpress.com/2016/09/29/multihilos/#:~:text=Un%20programa%20multihilo%20contiene%20dos,una%20forma%20especializada%20de%20multitarea.
