@@ -23,6 +23,7 @@ Now we have the multi-threadin, which is the ability of a central processing uni
 
 ![](https://www.tutorialspoint.com/operating_system/images/thread_processes.jpg)
 
+
 There are three types of multi-threading. The first one is called many to many relationship, which X user levels threads are multiplexing with X kernel levels threads. This model supply the best accuracy on concurrency. 
 
 
@@ -53,14 +54,16 @@ The multithreading was developed as a consequence of the stuck of the threadings
 CPU (central processing unit) interprets and carries out the basic instrcutions that operate a computer. A PC (personal computer) is a computer that can perform all by itself and it can be used just by one person at a time. Operating system is a set of programs that administrate all the activities among device hardware. Software (program) tells to the computer what tasks to perform and how to perform them. Parallelism is when tasks run at a time on a multicore processor. Kernel is a software that constitutes a fundamental part of the operating system with complete control over everything in the system.
 
 
+
 ### Problem statement
 
-Why has been developed the multithreading in operating systems and for what purpose has it come.
+What are the differences between threading and multi-threading and why multi-threading is better.
+
 
 
 ## Methodology
 
-I've searched different web pages about the topic and I contrasted it to write the true about it. First fo all, I've searched about what is the difference of meaning between threading and multithreading. Consequently, I've searched about the purpose of each one and their advantages and disadvantages. Finally, I've toked the information contrasted and I wrote a report talking about the difference between them and why is better multithreading than threading.
+I've searched different web pages about the topic and I contrasted it to write the true about it. First fo all, I've searched about the meaning, the advantages and disadvantages and the differents types of threading and multi-threading. Consequently, I've searched about the purpose of each one. Finally, I've toked the information contrasted and I wrote a report talking about threading and multi-threading and why is better multithreading than threading.
 
 The multithreading, mainly, was developed initially to improve the performance and to execute more than one program at a time. A part of other 
 PC improvements, the multithreading each time it is developing more and more until reaching a point where we cannot imagine.
@@ -71,6 +74,7 @@ PC improvements, the multithreading each time it is developing more and more unt
 The results are very simple. After look for some pages, I got the results that multithreading is much better than threading becuase we can execute more than one software at a time in compared with threading. 
 
 
+
 ## Conclusions 
 
 All in all, multithreading is much better for these reasons I commented before and this is why threading has been developed to multithreading. However, multithreading has their disadvantages.
@@ -79,6 +83,7 @@ All in all, multithreading is much better for these reasons I commented before a
 ## Future works
 
 Next future work I will write a report about the difference between multithreading and multiprocessing. The questions will be, what are the differences between them and why the people confuse why do people confuse one for the other?
+
 
 
 ## References
