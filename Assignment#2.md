@@ -88,6 +88,8 @@ Next future work I will write a report about the difference between multithreadi
 
 ## References
 
-https://chsosunal20162911526.wordpress.com/2016/09/29/multihilos/#:~:text=Un%20programa%20multihilo%20contiene%20dos,una%20forma%20especializada%20de%20multitarea.
-https://docs.oracle.com/cd/E13203_01/tuxedo/tux71/html/pgthr5.htm
-https://www.tutorialspoint.com/operating_system/os_multi_threading.htm#:~:text=A%20thread%20is%20a%20flow,which%20contains%20the%20execution%20history.&text=A%20thread%20is%20also%20called%20a%20lightweight%20process.
+* Chsosunal20162911526, /. (2016, September 30). MultiHilos. Retrieved October 20, 2020, from https://chsosunal20162911526.wordpress.com/2016/09/29/multihilos/
+
+* The BEA Documentation Source. (2016). BEA Tuxedo Release. Retrieved October 20, 2020, from https://docs.oracle.com/cd/E13203_01/tuxedo/tux71/html/pgthr5.htm
+
+* Tutorialspoint. (2016). Operating System - Multi-Threading. Retrieved October 21, 2020, from https://www.tutorialspoint.com/operating_system/os_multi_threading.htm
