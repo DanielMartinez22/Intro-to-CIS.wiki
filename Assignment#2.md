@@ -50,7 +50,7 @@ The multithreading was developed as a consequence of the stuck of the threadings
 
 ### Details of all items used
 
-CPU (central processing unit) interprets and carries out the basic instrcutions that operate a computer. A PC (personal computer) is a computer that can perform all by itself and it can be used just by one person at a time. Operating system is a set of programs that administrate all the activities among device hardware. Software (program) tells to the computer what tasks to perform and how to perform them. Parallelism is when tasks run at a time on a multicore processor.
+CPU (central processing unit) interprets and carries out the basic instrcutions that operate a computer. A PC (personal computer) is a computer that can perform all by itself and it can be used just by one person at a time. Operating system is a set of programs that administrate all the activities among device hardware. Software (program) tells to the computer what tasks to perform and how to perform them. Parallelism is when tasks run at a time on a multicore processor. Kernel is a software that constitutes a fundamental part of the operating system with complete control over everything in the system.
 
 
 ### Problem statement
