@@ -21,9 +21,24 @@ There are two types of threading. The first one is called user level threads, wh
 Now we have the multi-threadin, which is the ability of a central processing unit (CPU) to provide multiple threads of execution concurrently, supported by the operating system. Multi-threading has their advantages, which they are: improvement of the performance and the concurrency, access to multiple applications at the same time, reduced the number of servers, etc. But also has their disadvantages, which they are: difficulty of writing code, difficulty of testing, difficulty of managing concurrency, etc. So, multihtreading is good for the improvement of the PC but, otherwise, has its complications.
 
 
-![](https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/images/Chapter4/4_01_ThreadDiagram.jpg)
 ![](https://www.tutorialspoint.com/operating_system/images/thread_processes.jpg)
 
+There are three types of multi-threading. The first one is called many to many relationship, which X user levels threads are multiplexing with X kernel levels threads. This model supply the best accuracy on concurrency. 
+
+
+![](https://www.tutorialspoint.com/operating_system/images/many_to_many.jpg)
+
+
+The second type is called many to one relationship, which many user levels threads maps to one kernel levels thread.
+
+
+![](https://www.tutorialspoint.com/operating_system/images/many_to_one.jpg)
+
+
+The last type is called one to one relationship, which one user levels threads maps to one kernel levels threads. This type provides more concurrency than the many to one model. 
+
+
+![](https://www.tutorialspoint.com/operating_system/images/one_to_one.jpg)
 
 
 
