@@ -3,27 +3,39 @@
 
 ## Abstract
 
-How the multi-threading has been improved as time passed and what advantages and disadvantages has led to this great development to improve the performance of computers. This topic is very important because time ago we could not execute more than one software at the same time due that we had one simple processor. Now a days, we have a complex processor whose allows us execute and use more than one software at the same time.
+How the multi-threading has been improved as time passed and what advantages and disadvantages has led to this great development to improve the performance of computers. This topic is very important because time ago we could not execute more than one software at the same time due that we had one simple processor. Now a days, we have a complex processor whose allows us execute and use more than one software at a time.
 
 
 ## Introduction
 
-Now a days, all of us use every day the PC/laptop and we execute more than one software at the same time. But, before start talking what we have today, I will start talking about the past, how the threading in Operating systems worked.
+Now a days, all of us use every day the PC/laptop and we execute more than one software at a time. But, before start talking what we have today, I will start talking about how threading in Operating systems worked.
 
-Firts of all, I will explain the difference among thread and multi-thread. A thread is the smallest sequence of programmed instructions that can be managed idependently by a scheduler, which is tipically a part of the operating system. The differents threads share a serie of sources as memory space, open files, and so on. A multi-thread is the ability of a central processing unit (CPU) to provide multipple threads of execution concurrently, supported by the operating system. 
+Thread in Operating systems, is the smallest sequence of programmed instructions that can be managed independently by a scheduler, which is tipically a part of the operating system. Thread, also called lightweight process, improve perfomance through parallelism. Each thread belongs to a just one process and can't be outside a process. Thread has their advantages, which they are: are cheaper to create resources, threads allows parallelism, context switching between threads is much faster than context switching between processes. Also, have their disadvantages, which they are: as all threadings share the same memory space, if just one thread corrupts the memory space, all the others threads will suffer as well, and all the threads have to run on the same PC.
+
+There are two types of threading. The first one is called user level threads, which all applications threadings map to one kernel and this kernel doesn't has the knowledge of the applications threads. The second type is called kernel level threads, which are threads created by the user and it is supported inside the kernel of the operating system.
+
+
+![](https://www.tutorialspoint.com/operating_system/images/user_threads.jpg)
+
+
+Now we have the multi-threadin, which is the ability of a central processing unit (CPU) to provide multiple threads of execution concurrently, supported by the operating system. Multi-threading has their advantages, which they are: improvement of the performance and the concurrency, access to multiple applications at the same time, reduced the number of servers, etc. But also has their disadvantages, which they are: difficulty of writing code, difficulty of testing, difficulty of managing concurrency, etc. So, multihtreading is good for the improvement of the PC but, otherwise, has its complications.
+
 
 ![](https://www.cs.uic.edu/~jbell/CourseNotes/OperatingSystems/images/Chapter4/4_01_ThreadDiagram.jpg)
+![](https://www.tutorialspoint.com/operating_system/images/thread_processes.jpg)
+
+
+
 
 Threading was exploted with the final purpose that some programs will be easier to write: if a program can be split up in some tasks, it would be easer to program the algorithm as tasks or independents threads. 
 
 The multithreading was developed as a consequence of the stuck of the threadings in the lates 90s. This advance allows accelerate the total perfomance of the system processing in all the tasks.
 
-Multihtreading has their advantages and disadvantages. As for the advantages, has improved the performance and the concurrency, access to multiple applications at the same time, reduced the number of servers, etc. As for the disadvantages, difficulty of writing code, difficulty of testing, difficulty of managing concurrency, etc. So, multihtreading is good for the improvment of the PC but, otherwise, has its complications.
 
 
 ### Details of all items used
 
-CPU (central processing unit) interprets and carries out the basic instrcutions that operate a computer. A PC (personal computer) is a computer that can perform all by itself and it can be used just by one person at a time. Operating system is a set of programs that administrate all the activities among device hardware. Software (program) tells to the computer what tasks to perform and how to perform them.
+CPU (central processing unit) interprets and carries out the basic instrcutions that operate a computer. A PC (personal computer) is a computer that can perform all by itself and it can be used just by one person at a time. Operating system is a set of programs that administrate all the activities among device hardware. Software (program) tells to the computer what tasks to perform and how to perform them. Parallelism is when tasks run at a time on a multicore processor.
 
 
 ### Problem statement
@@ -58,3 +70,4 @@ Next future work I will write a report about the difference between multithreadi
 
 https://chsosunal20162911526.wordpress.com/2016/09/29/multihilos/#:~:text=Un%20programa%20multihilo%20contiene%20dos,una%20forma%20especializada%20de%20multitarea.
 https://docs.oracle.com/cd/E13203_01/tuxedo/tux71/html/pgthr5.htm
+https://www.tutorialspoint.com/operating_system/os_multi_threading.htm#:~:text=A%20thread%20is%20a%20flow,which%20contains%20the%20execution%20history.&text=A%20thread%20is%20also%20called%20a%20lightweight%20process.
