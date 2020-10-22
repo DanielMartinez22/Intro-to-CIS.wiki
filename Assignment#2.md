@@ -44,7 +44,6 @@ The last type is called one to one relationship, which one user levels threads m
 ![](https://www.tutorialspoint.com/operating_system/images/one_to_one.jpg)
 
 
-
 Threading was exploted with the final purpose that some programs will be easier to write: if a program can be split up in some tasks, it would be easer to program the algorithm as tasks or independents threads. 
 
 The multithreading was developed as a consequence of the stuck of the threadings in the lates 90s. This advance allows accelerate the total perfomance of the system processing in all the tasks.
