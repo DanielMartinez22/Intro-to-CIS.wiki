@@ -46,19 +46,19 @@ To create a database, I have to take a topic, so in my case I've choosen soccer.
 Once I got all the fields and all the tables I want to write, its time to write the records. In the case of the player's table, I will start writing their name, their country and their position in the field. In the second table, I will write the team's names, their presidents and their stadiums.
 
 
-![screenshot](https://drive.google.com/file/d/1aluMG_nH9uSq30TCz3PXDiGMmPBSslSn/view?usp=sharing)
+[![Player-table.png](https://i.postimg.cc/pyNJkc4B/Player-table.png)](https://postimg.cc/y3PR8jVJ)
 
 
 In some tables I will repeat the same fields as countries, position in the field, teams, etc. So I created codes in all of these repeated terms to don't repeat them all the time. To do that, I did relationships between the tables which share the same fields. 
 
 
-![](https://drive.google.com/file/d/1nUIJRMwPqKabJ3ydQ1Xsy5QIpWm936gm/view?usp=sharing)
+[![Relationships.png](https://i.postimg.cc/K82d80jL/Relationships.png)](https://postimg.cc/8jZyyBhP)
 
 
 Finally, I created the queries. The queries are used to search specific things as for example any player, his born country, his team and his position in the field. So, I created other realtinships between these tables to create these queries.
 
 
-![](https://drive.google.com/file/d/1bcKRexQDgFNzaC9LjqReikm5ZcYGjBvy/view?usp=sharing)
+[![Query-players.png](https://i.postimg.cc/xChZDRBX/Query-players.png)](https://postimg.cc/BL5p2xS3)
 
 
 ## Results
