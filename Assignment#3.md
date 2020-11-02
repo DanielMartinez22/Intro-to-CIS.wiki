@@ -77,7 +77,7 @@ After having created the database, the results are that database is very useful 
 
 ## Conclusions
 
-To sum up, dataabse is useful and will be useful for the future because every time there are more information to collect.
+To sum up, database is useful and will be useful for future works because every time there are more information to collect.
 
 ***
 
