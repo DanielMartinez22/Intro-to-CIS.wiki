@@ -18,7 +18,7 @@ Firts of all, database is a set of information that is scheduled so that it can 
 ![](https://teachcomputerscience.com/wp-content/uploads/2016/12/dbase_components.png)
 
 
-There are lot of databases, but the one I have used is called relational database. This kind of database, are classified in a set of tables where the data are wrote on it. Each table, has his record and field as I said before. SQL (Structured Query Language) is the standard user and app program interface for this kind of database.
+There are lot of database types, but the one I have used is called relational database. This kind of database, are classified in a set of tables where the data are wrote on it. Each table, has its record and field as I said before. SQL (Structured Query Language) is the standard language used by users in apps or programs interface for this kind of database.
 
 
 ![](https://www.tutorialspoint.com/assets/questions/images/112548-1532342000.jpg)
@@ -55,13 +55,13 @@ Once I got all the fields and all the tables I want to write, its time to write 
 [![Player-table.png](https://i.postimg.cc/pyNJkc4B/Player-table.png)](https://postimg.cc/y3PR8jVJ)
 
 
-In some tables I will repeat the same fields as countries, position in the field, teams, etc. So I created codes in all of these repeated terms to don't repeat them all the time. To do that, I did relationships between the tables which share the same fields. 
+In some tables I've repeated the same fields as countries, position in the field, teams, etc. So I've created codes in all of these repeated terms for not repeating them. To do that, I did relationships between the tables which share the same fields. 
 
 
 [![Relationships.png](https://i.postimg.cc/K82d80jL/Relationships.png)](https://postimg.cc/8jZyyBhP)
 
 
-Finally, I created the queries. The queries are used to search specific things as for example any player, his born country, his team and his position in the field. So, I created other realtinships between these tables to create these queries.
+Finally, I've created the queries. The queries are used to search specific things as for example any player, his born country, his team and his position in the field. So, I created other realtinships between these tables to create these queries.
 
 
 [![Query-players.png](https://i.postimg.cc/xChZDRBX/Query-players.png)](https://postimg.cc/BL5p2xS3)
