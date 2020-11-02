@@ -1,10 +1,12 @@
 # Soccer database
 
+***
 
 ## Abstract
 
 Learn how to create a database and their main concepts as fields, records and queries. Database is very important now a days because in a huge business has lot of information about the customers. If they need any information about any costumer, instead of search manually that information, they use the database which searches that information in a second.
 
+***
 
 ## Introduction
 
@@ -22,6 +24,8 @@ There are lot of databases, but the one I have used is called relational databas
 ![](https://www.tutorialspoint.com/assets/questions/images/112548-1532342000.jpg)
 
 
+***
+
 ### Details of all items used
 
 Field (database): refers to columns, or vertical categories of data.
@@ -29,11 +33,13 @@ Record (database): refers to rows, or horizontal groupings of unique field data.
 Query (database): is a way of requesting information from the database.
 Table (database): is a collection of related data held in a table format within a database.
 
+***
 
 ### Problem statement
 
 How can I create a database?
 
+***
 
 ## Methodology
 
@@ -61,20 +67,25 @@ Finally, I created the queries. The queries are used to search specific things a
 [![Query-players.png](https://i.postimg.cc/xChZDRBX/Query-players.png)](https://postimg.cc/BL5p2xS3)
 
 
+***
+
 ## Results
 
 After having created the database, the results are that database is very useful because we have the oportunity to create the query that we want to look for information about we need.
 
+***
 
 ## Conclusions
 
 To sum up, dataabse is useful and will be useful for the future because every time there are more information to collect.
 
+***
 
 ## Future works
 
 Next future work I will do another database about MVC students.
 
+***
 
 ## References
 
