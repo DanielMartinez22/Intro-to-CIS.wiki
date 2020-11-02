@@ -46,7 +46,7 @@ To create a database, I have to take a topic, so in my case I've choosen soccer.
 Once I got all the fields and all the tables I want to write, its time to write the records. In the case of the player's table, I will start writing their name, their country and their position in the field. In the second table, I will write the team's names, their presidents and their stadiums.
 
 
-![](https://drive.google.com/file/d/1aluMG_nH9uSq30TCz3PXDiGMmPBSslSn/view?usp=sharing)
+![screenshot](https://drive.google.com/file/d/1aluMG_nH9uSq30TCz3PXDiGMmPBSslSn/view?usp=sharing)
 
 
 In some tables I will repeat the same fields as countries, position in the field, teams, etc. So I created codes in all of these repeated terms to don't repeat them all the time. To do that, I did relationships between the tables which share the same fields. 
