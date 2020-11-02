@@ -96,3 +96,5 @@ Next future work I will do another database about MVC students.
 - https://github.com/DanielMartinez22/Intro-to-CIS/tree/master/Assignment%20%233/Documentation
 
 - https://github.com/DanielMartinez22/Intro-to-CIS/tree/master/Assignment%20%233/Source
+
+- https://github.com/DanielMartinez22/Intro-to-CIS/blob/master/Assignment%20%233/Read%20me.txt
