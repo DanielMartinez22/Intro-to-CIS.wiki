@@ -63,6 +63,18 @@ Finally, I created the queries. The queries are used to search specific things a
 
 ## Results
 
+After having created the database, the results are that database is very useful because we have the oportunity to create the query that we want to look for information about we need.
+
+
+## Conclusions
+
+To sum up, dataabse is useful and will be useful for the future because every time there are more information to collect.
+
+
+## Future works
+
+Next future work I will do another database about MVC students.
+
 
 ## References
 
