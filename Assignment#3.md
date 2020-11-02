@@ -40,7 +40,8 @@ How can I create a database?
 To create a database, I have to take a topic, so in my case I've choosen soccer. Once I've choosen my topic, I started writing in a draft the possibles tables and its fields that I can do about this topic. For example I've choosen the tables players and teams. Within the first table, I wrote the fields (player name, their countries, position in the field, their teams code, and so on) and, in the second table I wrote other fields (division, president, stadium, and so on).
 
 
-![screenshot](http://url/to/img.png)
+![screenshot](file:///C:/Users/danie/OneDrive/Documentos/Trabajos%20DANI/UNI/Team%20table.PNG)
+
 
 Once I got all the fields and all the tables I want to write, its time to write the records. In the case of the player's table, I will start writing their name, their country and their position in the field. In the second table, I will write the team's names, their presidents and their stadiums.
 
