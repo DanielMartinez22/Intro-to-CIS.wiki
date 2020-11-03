@@ -28,9 +28,13 @@ There are lot of database types, but the one I have used is called relational da
 
 ### Details of all items used
 
+
 Field (database): refers to columns, or vertical categories of data.
+
 Record (database): refers to rows, or horizontal groupings of unique field data.
+
 Query (database): is a way of requesting information from the database.
+
 Table (database): is a collection of related data held in a table format within a database.
 
 ***
