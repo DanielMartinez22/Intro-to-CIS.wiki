@@ -14,4 +14,10 @@ In this subject called Introduction to Computer Information Systems (Intro to CI
 
 ## Introduction
 
+de cada uno de los 14 cap que hemos echo, he hecho un resumen para explicar detalladamente los conceptos.
 
+***
+
+### Details of all items used
+
+En este report no he usado ningun concepto especifico.
