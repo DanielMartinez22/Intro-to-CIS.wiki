@@ -14,7 +14,7 @@ In this subject called Introduction to Computer Information Systems (Intro to CI
 
 ## Introduction
 
-de cada uno de los 14 cap que hemos echo, he hecho un resumen para explicar detalladamente los conceptos.
+of each of the 14 chapters that we have done, I have done a summary to explain in detail de cada uno de los 14 cap que hemos echo, he hecho un resumen para explicar detalladamente los conceptos.
 
 ***
 
