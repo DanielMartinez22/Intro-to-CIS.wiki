@@ -21,3 +21,36 @@ de cada uno de los 14 cap que hemos echo, he hecho un resumen para explicar deta
 ### Details of all items used
 
 En este report no he usado ningun concepto especifico.
+
+***
+
+### Problem statement
+What I learned along this semester.
+
+***
+
+## Methodolgy
+
+Para cada uno de cada capitulo, he cogido los conceptos mas importantes y los he descrito y enlazado.
+
+***
+
+## Results
+
+He aprendido los conceptos de cada tema.
+
+***
+
+## Conclusion
+
+Con el aprendizaje de estos cinceptos tendre la base apra hacer avanzar con las siguientes clases de la carrera.
+
+***
+
+## References
+
+- Brightspace, Intro to CIS, Chapter 1-14.
+-
+-
+-
+-
