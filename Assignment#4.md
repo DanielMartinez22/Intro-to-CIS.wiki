@@ -44,14 +44,14 @@ I've learned the main concpets of each chapter.
 
 ## Conclusion
 
-Con el aprendizaje de estos cinceptos tendre la base apra hacer avanzar con las siguientes clases de la carrera.
+With the learning of these concepts I will have the basis to advance with the following classes of the career.
 
 ***
 
 ## References
 
 - Brightspace, Intro to CIS, Chapter 1-14.
--
--
--
--
+- 
+- 
+- 
+- 
