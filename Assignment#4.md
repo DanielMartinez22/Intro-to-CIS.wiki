@@ -14,7 +14,7 @@ In this subject called Introduction to Computer Information Systems (Intro to CI
 
 ## Introduction
 
-of each of the 14 chapters that we have done, I have done a summary to explain in detail the concepts.
+Of each of the 14 chapters that we have done, I have done a summary to explain in detail the concepts.
 
 ***
 
