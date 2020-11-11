@@ -48,6 +48,12 @@ With the learning of these concepts I will have the basis to advance with the fo
 
 ***
 
+## Future work
+
+I will learn now concepts related with the once I learned before.
+
+***
+
 ## References
 
 - Brightspace, Intro to CIS, Chapter 1-14.
