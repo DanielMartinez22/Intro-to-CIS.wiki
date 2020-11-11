@@ -14,30 +14,31 @@ In this subject called Introduction to Computer Information Systems (Intro to CI
 
 ## Introduction
 
-of each of the 14 chapters that we have done, I have done a summary to explain in detail de cada uno de los 14 cap que hemos echo, he hecho un resumen para explicar detalladamente los conceptos.
+of each of the 14 chapters that we have done, I have done a summary to explain in detail the concepts.
 
 ***
 
 ### Details of all items used
 
-En este report no he usado ningun concepto especifico.
+In this report I didn't used any specific concept.
 
 ***
 
 ### Problem statement
+
 What I learned along this semester.
 
 ***
 
 ## Methodolgy
 
-Para cada uno de cada capitulo, he cogido los conceptos mas importantes y los he descrito y enlazado.
+For each chapter, I've chosen the main concepts and I described and linked them.
 
 ***
 
 ## Results
 
-He aprendido los conceptos de cada tema.
+I've learned the main concpets of each chapter.
 
 ***
 
