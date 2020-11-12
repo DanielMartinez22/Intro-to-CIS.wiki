@@ -303,7 +303,7 @@ With the learning of these concepts I will have the bases to advance with the fo
 
 ## Future work
 
-I will learn now concepts related with the once I learned before.
+I will learn new concepts related with the once I learned before.
 
 ***
 
