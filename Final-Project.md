@@ -35,6 +35,8 @@ Interactive 360 ° Light Field Display: The presented system consists of a high-
 
 • Allows interactivity with the holographic image.
 
+![](https://eluniversoinvisible.files.wordpress.com/2008/08/lfd_01.jpg )
+
 There are different types of holograms: 
 
 Fresnel holograms: These are the simplest, most realistic and impressive holograms, but they can only be observed with the light of a laser. 
