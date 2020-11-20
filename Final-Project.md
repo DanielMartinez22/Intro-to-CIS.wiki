@@ -143,6 +143,19 @@ Why? Well let’s put the next current example, it is the case of the Lindow Man
 
 ## FUTURE WORK
 
+After discussing and explaining all we know nowadays about holograms, what could be the future of this? Will it be valuable over time and beneficial? 
+
+
+Probably, on our opinion as a team, we think that the future of holograms will be established on banknotes, valuable artistic drawings and original sculptures from famous artists of all different eras, and VR and AR videogames. Like we have been saying this far, holograms are the state-of-the-art technological breakthrough nowadays and it really has a bright future ahead that will help us in our daily lives and will be involved in society.  
+
+  
+Lastly but not least, regarding our course, holograms will really be useful on this field when talking about information storage: 
+
+  
+Just saying, imagine creating an optical hologram of a page with information and then someone smash it and destroy it, thanks to this hologram you can reconstruct this page without any problem at all, making holographic data and information pretty reliable for tomorrow unlike SD, CD, DVD, and other types of data gathered.
+
+![](https://www.clean-rooms.org/wp-content/uploads/2018/06/hologram2.jpg)
+
 
 ## REFERENCES
 
