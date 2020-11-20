@@ -140,3 +140,14 @@ Why? Well let’s put the next current example, it is the case of the Lindow Man
 ***
 
 ## FUTURE WORK
+
+
+## REFERENCES
+
+- Ask Difference published March 26, 2018, from https://www.askdifference.com/holograph-vs-hologram. 
+
+- Niurka Guerra, M. (2017). La holografía. Retrieved November 18, 2020, from https://www.monografias.com/trabajos98/holografia/holografia.shtml 
+
+- Research, B. (2020, June 29). Holographic optics for thin and lightweight virtual reality. Retrieved November 20, 2020, from https://research.fb.com/blog/2020/06/holographic-optics-for-thin-and-lightweight-virtual-reality/ 
+
+- Wilson, T. (2020, June 30). How Holograms Work. Retrieved November 20, 2020, from https://science.howstuffworks.com/hologram.htm 
