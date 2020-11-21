@@ -183,4 +183,6 @@ Just saying, imagine creating an optical hologram of a page with information and
 
 - Research, B. (2020, June 29). Holographic optics for thin and lightweight virtual reality. Retrieved November 20, 2020, from https://research.fb.com/blog/2020/06/holographic-optics-for-thin-and-lightweight-virtual-reality/ 
 
-- Wilson, T. (2020, June 30). How Holograms Work. Retrieved November 20, 2020, from https://science.howstuffworks.com/hologram.htm 
+- Wilson, T. (2020, June 30). How Holograms Work. Retrieved November 20, 2020, from https://science.howstuffworks.com/hologram.htm
+
+- https://github.com/DanielMartinez22/Intro-to-CIS/tree/master/Final%20Project
